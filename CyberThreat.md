@@ -1,7 +1,9 @@
 Welcome to the CyberThreatBehavior wiki!
 
-|scan| intrusion        | infection |latern moment| malious effective|
-|---:|:----------------:|:---------:|:-----------:|:----------------:| 
-|    | exploit          |     1     |             |                  |  
-|    | default password |     2     |             |                  |
-|    | default password |     3     |             |                  |
+|scan| external intrusion  | infection |latern moment      | malious effective|
+|---:|:-------------------:|:---------:|:-----------------:|:----------------:| 
+|    | exploit             |           |   exploit         |     DDoS         |  
+|    | default password    |           |  default password |     Rasom        |
+|    | bruteforce password |           |                   |     Miner        |
+|    | email deliver       |   BYPASS  |                   |     steal        |
+|    | driverby            |   PERSIS  |                   |     bot          |
