@@ -2,7 +2,7 @@ Welcome to the CyberThreatBehavior wiki!
 
 |scan/Probes| external intrusion  | infection   |latern moment      | malious effective|
 |----------:|:-------------------:|:-----------:|:-----------------:|:----------------:| 
-|           | [exploit](https://github.com/cyberstarsky/CyberThreatBehavior/wiki/exploit)|  [Execution](https://github.com/cyberstarsky/CyberThreatBehavior/wiki/CyberThreat/Execution) |   [exploit](https://github.com/cyberstarsky/CyberThreatBehavior/wiki/exploit)|     DDoS         |  
+|           | [exploit](https://github.com/cyberstarsky/CyberThreatBehavior/wiki/exploit)|  [Execution](https://github.com/cyberstarsky/CyberThreatBehavior/wiki/CyberThreat/Execution) |   [exploit](https://github.com/cyberstarsky/CyberThreatBehavior/wiki/exploit)|     [DDoS](https://github.com/cyberstarsky/CyberThreatBehavior/wiki/DDoS)|  
 |           | default password    |             |  default password |     Rasom        |
 |           | bruteforce password |             |                   |     Miner        |
 |           | email deliver       |   BYPASS    |                   |     steal        |
