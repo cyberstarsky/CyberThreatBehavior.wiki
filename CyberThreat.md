@@ -1,12 +1,12 @@
 Welcome to the CyberThreatBehavior wiki!
 
-|scan/Probes| external intrusion  | infection   |latern moment      | malious effective|
-|----------:|:-------------------:|:-----------:|:-----------------:|:----------------:| 
-|           | [exploit](https://github.com/cyberstarsky/CyberThreatBehavior/wiki/exploit)|  [Execution](https://github.com/cyberstarsky/CyberThreatBehavior/wiki/CyberThreat/Execution) |   [exploit](https://github.com/cyberstarsky/CyberThreatBehavior/wiki/exploit)|     [DDoS](https://github.com/cyberstarsky/CyberThreatBehavior/wiki/DDoS)|  
-|           | default password    |             |  default password |     Rasom        |
-|           | bruteforce password |             |                   |     Miner        |
-|           | [Spearphishing](https://github.com/cyberstarsky/CyberThreatBehavior/wiki/Spearphishing)    |   BYPASS    |                   |     steal        |
-|           | driverby            | Persistence |                   |     bot          |
+|scan/Probes| external intrusion  | infection   |latern moment      | Romote control    | malious effective|
+|----------:|:-------------------:|:-----------:|:-----------------:|:-----------------:|:----------------:| 
+|           | [exploit](https://github.com/cyberstarsky/CyberThreatBehavior/wiki/exploit)|  [Execution](https://github.com/cyberstarsky/CyberThreatBehavior/wiki/CyberThreat/Execution) |   [exploit](https://github.com/cyberstarsky/CyberThreatBehavior/wiki/exploit)|   domainrequest     | [DDoS](https://github.com/cyberstarsky/CyberThreatBehavior/wiki/DDoS)|  
+|           | default password    |             |  default password |    connect C&C       |     Rasom        |
+|           | bruteforce password |             |                   |    SendOnline        |       Miner      |
+|           | [Spearphishing](https://github.com/cyberstarsky/CyberThreatBehavior/wiki/Spearphishing)    |   BYPASS    |                   |            | steal             |
+|           | driverby            | Persistence |                   |     C&C response    |   bot         |
 
 
 scan/Probes:This category includes any activity that seeks to access or identify a federal agency computer, open ports, protocols, service, or any combination for later exploit. This activity does not directly result in a compromise or denial of service.
